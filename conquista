@@ -1,0 +1,43 @@
+data = {
+"title": {
+"text": {
+"headline": "Encuentros y conquista de Mesoamérica (1517–1521)",
+"text": "Cronología desde el primer contacto español en Yucatán hasta la caída de Tenochtitlan."
+}
+},
+"events": [
+{"start_date": {"year": "1517", "month": "2", "day": "8"},
+"text": {"headline": "Primer contacto español con Yucatán", "text": "Francisco Hernández de Córdoba llega a Yucatán, Campeche y Champotón, marcando el primer encuentro entre españoles y pueblos mesoamericanos."},
+"media": {"url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Francisco_Hern%C3%A1ndez_de_C%C3%B3rdoba.jpg", "credit": "Wikimedia Commons", "caption": "Retrato de Francisco Hernández de Córdoba"}},
+{"start_date": {"year": "1518", "month": "5", "day": "1"},
+"text": {"headline": "Expedición de Juan de Grijalva", "text": "Juan de Grijalva explora las costas del Golfo de México y confirma la existencia de grandes civilizaciones."},
+"media": {"url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Juan_de_Grijalva.jpg", "credit": "Wikimedia Commons", "caption": "Retrato de Juan de Grijalva"}},
+{"start_date": {"year": "1519", "month": "2", "day": "10"},
+"text": {"headline": "Llegada de Cortés a Cozumel", "text": "Hernán Cortés desembarca en Cozumel y posteriormente funda la Villa Rica de la Vera Cruz."},
+"media": {"url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Hernan_Cortes.jpg", "credit": "Wikimedia Commons", "caption": "Retrato de Hernán Cortés"}},
+{"start_date": {"year": "1519", "month": "4", "day": "1"},
+"text": {"headline": "Alianza con los totonacas", "text": "Cortés establece la primera alianza indígena importante con los totonacas, quienes estaban sometidos por los mexicas."},
+"media": {"url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Totonac_Dancer.jpg", "credit": "Wikimedia Commons", "caption": "Danzante totonaca"}},
+{"start_date": {"year": "1519", "month": "9", "day": "1"},
+"text": {"headline": "Batalla y alianza con Tlaxcala", "text": "Tras enfrentamientos iniciales, los tlaxcaltecas se convierten en los aliados más importantes de Cortés."},
+"media": {"url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Tlaxcalteca_Warrior.jpg", "credit": "Wikimedia Commons", "caption": "Guerrero tlaxcalteca"}},
+{"start_date": {"year": "1519", "month": "10", "day": "1"},
+"text": {"headline": "Matanza de Cholula", "text": "Cortés ordena un ataque preventivo en Cholula, causando cientos de muertes y enviando un mensaje de poder."},
+"media": {"url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Cholula_Pyramid.jpg", "credit": "Wikimedia Commons", "caption": "Gran Pirámide de Cholula"}},
+{"start_date": {"year": "1519", "month": "11", "day": "8"},
+"text": {"headline": "Entrada a Tenochtitlan", "text": "Cortés y sus aliados indígenas entran a Tenochtitlan y son recibidos por Moctezuma II."},
+"media": {"url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Moctezuma_II.jpg", "credit": "Wikimedia Commons", "caption": "Moctezuma II"}},
+{"start_date": {"year": "1520", "month": "5", "day": "22"},
+"text": {"headline": "Matanza del Templo Mayor", "text": "Pedro de Alvarado ordena una matanza durante una ceremonia religiosa mexica, provocando una rebelión general."},
+"media": {"url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Templo_Mayor.jpg", "credit": "Wikimedia Commons", "caption": "Templo Mayor de Tenochtitlan"}},
+{"start_date": {"year": "1520", "month": "6", "day": "30"},
+"text": {"headline": "La Noche Triste", "text": "Los españoles y sus aliados intentan huir de Tenochtitlan; muchos mueren durante la retirada."},
+"media": {"url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/La_Noche_Triste.jpg", "credit": "Wikimedia Commons", "caption": "Representación de la Noche Triste"}},
+{"start_date": {"year": "1521", "month": "8", "day": "13"},
+"text": {"headline": "Caída de Tenochtitlan", "text": "Cuauhtémoc es capturado y la ciudad cae tras un largo asedio, marcando el fin del Imperio mexica."},
+"media": {"url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cuauhtemoc.jpg", "credit": "Wikimedia Commons", "caption": "Cuauhtémoc, último tlatoani mexica"}}
+]
+}
+with open('timeline.json', 'w', encoding='utf-8') as f:
+json.dump(data, f, ensure_ascii=False, indent=2)
+"timeline.json file created"
